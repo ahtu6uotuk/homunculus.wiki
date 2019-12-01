@@ -2,3 +2,7 @@
 
 Зачем вы созданы? Есть ли у вас братья и сестры? Почему хозяина нет рядом?
 Как выбраться из клетки, в которой вы заперты, и что за шум снаружи?
+
+ * [Геймплей](https://github.com/ahtu6uotuk/homunculus/wiki/Геймплей)
+ * [Сюжет](https://github.com/ahtu6uotuk/homunculus/wiki/Сюжет)
+ * [Требования](https://github.com/ahtu6uotuk/homunculus/wiki/Требования)
