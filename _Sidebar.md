@@ -7,3 +7,5 @@
     * [Трехмерный мир](https://github.com/ahtu6uotuk/homunculus/wiki/Трехмерный-мир)
     * [Персонажи](https://github.com/ahtu6uotuk/homunculus/wiki/Персонажи)
     * [Система](https://github.com/ahtu6uotuk/homunculus/wiki/Система)
+
+хИстория изменений](https://github.com/ahtu6uotuk/homunculus/wiki/_history)
